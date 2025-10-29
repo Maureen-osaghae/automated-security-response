@@ -307,4 +307,4 @@ Consider these improvements for production use:
 
 ---
 
-**Built with ❤️ by Cybr for the security community**
+
